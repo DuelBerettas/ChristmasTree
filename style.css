@@ -4,8 +4,9 @@ html, body{
           overflow: hidden;
           @font-face {
                     font-family: "Baloo";
-                    src: url("Baloo2-VariableFont_wght.ttf") format("truetype");
+                    src: url("./Baloo2-VariableFont_wght.ttf") format("truetype");
                     font-weight: 400 800;
-}
+                    font-style: normal;
+          }
 }
 

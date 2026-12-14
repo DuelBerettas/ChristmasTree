@@ -219,7 +219,7 @@ function create_line(){
 
                     char.textContent = word[i];
                     char.style.fontSize = fontSize + "px";
-                    char.style.fontFamily = "'Baloo 2', cursive";
+                    char.style.fontFamily = "'Baloo', cursive";
                     char.style.fontWeight = "700";
                     char.style.color = "#B5001C";
                     char.style.display = "inline-block";
