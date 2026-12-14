@@ -2,6 +2,10 @@
 
 html, body{
           overflow: hidden;
-          @import url('https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;500;600;700;800&display=swap');
+          @font-face {
+                    font-family: "Baloo";
+                    src: url("Baloo2-VariableFont_wght.ttf") format("truetype");
+                    font-weight: 400 800;
+}
 }
 

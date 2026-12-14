@@ -202,7 +202,8 @@ function create_line(){
           let word = tree[current];
 
           let line = document.createElement("div");
-
+          line.style.fontFamily = "Baloo, cursive";
+          line.style.fontWeight = "700";
           line.style.position = "fixed";
           line.style.left = "50%";
           line.style.top = "0px";
@@ -420,13 +421,13 @@ if(phrase_1){
           img.style.position = "absolute";
           
           if(innerWidth <= 700){
-                    img.style.width = "45px";
-                    img.style.height= "45px";
+                    img.style.width = "300px";
+                    img.style.height= "300px";
                     img.style.left = `${innerWidth*0.01}px`;
                     img.style.top = `${innerHeight*0.8}px`;
 
-                    giftbox_img.style.width = "100px";
-                    giftbox_img.style.height = "100px";
+                    giftbox_img.style.width = "250px";
+                    giftbox_img.style.height = "250px";
                     giftbox_img.style.left = `${innerWidth*0.6}px`;
                     giftbox_img.style.top = `${innerHeight*0.25}px`;
           }
