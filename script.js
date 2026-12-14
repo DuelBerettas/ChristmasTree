@@ -426,8 +426,8 @@ if(phrase_1){
                     img.style.left = `${innerWidth*0.01}px`;
                     img.style.top = `${innerHeight*0.8}px`;
 
-                    giftbox_img.style.width = "100px";
-                    giftbox_img.style.height = "100px";
+                    giftbox_img.style.width = "200px";
+                    giftbox_img.style.height = "200px";
                     giftbox_img.style.left = `${innerWidth*0.6}px`;
                     giftbox_img.style.top = `${innerHeight*0.25}px`;
           }
