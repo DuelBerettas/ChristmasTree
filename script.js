@@ -421,13 +421,13 @@ if(phrase_1){
           img.style.position = "absolute";
           
           if(innerWidth <= 700){
-                    img.style.width = "300px";
-                    img.style.height= "300px";
+                    img.style.width = "100px";
+                    img.style.height= "100px";
                     img.style.left = `${innerWidth*0.01}px`;
                     img.style.top = `${innerHeight*0.8}px`;
 
-                    giftbox_img.style.width = "250px";
-                    giftbox_img.style.height = "250px";
+                    giftbox_img.style.width = "100px";
+                    giftbox_img.style.height = "100px";
                     giftbox_img.style.left = `${innerWidth*0.6}px`;
                     giftbox_img.style.top = `${innerHeight*0.25}px`;
           }
